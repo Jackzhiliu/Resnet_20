@@ -1,0 +1,10 @@
+# PDF files
+*.pdf
+
+# Log files and log directories
+*.log
+*_log/
+**/log*.txt
+
+# OS
+.DS_Store
